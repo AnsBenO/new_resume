@@ -1,0 +1,122 @@
+% !TEX program = lualatex
+
+\documentclass[10pt,a4paper]{article} % Reduced font size from 11pt to 10pt
+
+% ---------- ATS-FRIENDLY SETUP ----------
+% Ultra-compact 1cm margins to maximize printable area
+\usepackage[a4paper, margin=0.7cm]{geometry}
+
+\usepackage{fontspec}
+\IfFontExistsTF{Calibri}{\setmainfont[Ligatures=TeX]{Calibri}}{\setmainfont[Ligatures=TeX]{Carlito}}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+    citecolor=black
+}
+
+\pagestyle{empty}
+\raggedbottom % Prevents vertical stretching across the page
+
+% Tight section formatting (Reduced spacing above to 0.6em and below to 0.2em)
+\titleformat{\section}
+  {\large\bfseries\MakeUppercase}
+  {}{0em}{}
+\titlespacing{\section}{0pt}{0.6em}{0.2em}
+
+% Compact job header macro
+\newcommand{\jobheader}[3]{%
+  \noindent [#2] \textbf{#1}, \textit{#3}\par\vspace{4pt}
+}
+
+% Tight bullet point spacing (Removed linespread multiplier, zeroed itemsep/topsep)
+\setlist[itemize]{
+  leftmargin=10em,
+  itemsep=1.5pt,
+  topsep=2pt,
+  parsep=2pt,
+  partopsep=0pt
+}
+\begin{document}
+
+\definecolor{slate}{RGB}{47, 62, 78}  % adjust RGB to taste
+% ---------- HEADER ----------
+\begin{center}
+    {\LARGE \textbf{Anass Ben Omar}}\\[0.2em]
+    {\large Software Developer \textbar\ IT Operations}\\[0.4em]
+    Tetouan (able to relocate), Morocco\\
+    Email: \href{mailto:anas-ben-omar@outlook.com}{anas-ben-omar@outlook.com} \textbar\
+    Linkedin: \href{https://www.linkedin.com/in/anass-benomar-159374274}{linkedin.com/in/anass-benomar-159374274} \textbar\
+    Website: \href{https://ansbeno.com}{ansbeno.com}
+\end{center}
+\section*{Profile}
+Backend Developer and Support Engineer with professional expertise in designing robust backend services using Java and Spring Boot, combined with hands-on experience in L2 production support, log analysis, and enterprise application management.
+% ---------- WORK EXPERIENCE ----------
+\section*{Work Experience}
+
+\jobheader{Full Stack Engineer (Graduation Project)}{July 2026 -- Present}{E-AMBITION, Morocco}
+\begin{itemize}
+    \item Developed full-stack features using \textbf{Java} and \textbf{Spring Boot}, alongside Angular Material, for a web application as part of an end-of-studies internship.
+    \item Implemented user, project, and team management features for administrator and organization roles.
+    \item Integrated frontend and backend components through \textbf{REST APIs}, using OpenAPI, Swagger, and Postman for API documentation and testing.
+\end{itemize}
+
+\jobheader{Junior Developer}{October 2024 -- June 2026}{NTT DATA Morocco, Tetouan}
+\begin{itemize}
+    \item \textbf{Transport Hub -- Vehicle Management Application}: Developed features using \textbf{Spring Boot}, Angular, and PrimeNG, including \textbf{automated email reports}, reservation tracking, and real-time vehicle availability; troubleshot frontend and backend issues to \textbf{improve application reliability}.
+    
+    \item \textbf{Kafaa'at -- Employee Management Application}: Developed employee management, project tracking, and talent pool modules using \textbf{Spring Boot} and Angular; \textbf{achieved over 80\% backend test coverage} using JUnit, Mockito, and JaCoCo.
+\end{itemize}
+
+
+
+\jobheader{L2 Production Support | Application Management}{February 2025 -- March 2026}{TIM}
+\begin{itemize}
+    \item Investigated production failures and application errors using \textbf{Kibana and the ELK Stack} (Elasticsearch, Logstash, Kibana), analyzing logs to support incident diagnosis and resolution.
+    \item Troubleshot \textbf{Linux/Unix} server issues via SSH, SuperPuTTY, and SecureCRT, performing filesystem maintenance and SSL certificate renewals.
+    \item Monitored \textbf{containerized applications on Google Kubernetes Engine (GKE)}, investigating pod-level issues and supporting service availability.
+    \item Collaborated in \textbf{English} with developers, support teams, and infrastructure engineers through \textbf{chat, phone calls, and Microsoft Teams meetings} to investigate incidents, exchange technical findings, and coordinate troubleshooting.
+
+\end{itemize}
+% ---------- EDUCATION ----------
+\section*{Academic Education}
+
+\jobheader{Diplôme du Cycle d'Approfondissement (DCA) -- Génie Logiciel et Développement Web}{October 2025 -- Present}{ENSA Tetouan, Computer Engineering}
+
+\jobheader{Technicien Spécialisé en Développement Digital -- Associate Degree in Web Full Stack Development}{2022 -- 2024}{OFPPT (L'Office de la Formation Professionnelle et de la Promotion du Travail), Tetouan}
+
+
+
+% ---------- TRAINING ----------
+\section*{Internal Training}
+\begin{itemize}
+    \item Internal Java Training Program (Becario) -- \textbf{NTT DATA} -- Core Java, Jakarta EE, Spring Boot
+    \item Proyecto Cole -- \textbf{NTT DATA} - \textbf{Cervantes} -- Spanish Language Training
+    \item Generative AI Training -- \textbf{NTT DATA} – \textbf{Knowledge Bridge Center} -- Prompt Engineering and AI API Integration
+    \item Angular Level II: Intermediate -- \textbf{NTT DATA} - \textbf{Knowledge Bridge Center} -- TypeScript and Angular Training
+\end{itemize}
+
+% ---------- CERTIFICATIONS ----------
+\section*{Certifications}
+\begin{itemize}
+    \item \textbf{C1 Advanced English Core Skills — Score: 585/600} -- British Council -- \href{https://www.c1english.com/}{Link}
+    \item \textbf{OAuth 2.0} in \textbf{Spring Boot} Applications -- Udemy -- \href{https://www.udemy.com/certificate/UC-b0d8b144-6a97-411b-8e3d-01cdb8f3efad/}{Link}
+    \item Micro-Certification -- Welcome to \textbf{ServiceNow} -- ServiceNow -- \href{https://www.credly.com/badges/c749f509-40f0-4909-a883-db694c019229/public_url}{Link}
+\end{itemize}
+
+% ---------- SKILLS ----------
+
+\section*{Skills}
+
+\textbf{Backend Development:} \textbf{Java}, \textbf{Spring Boot}, JPA, Hibernate, \textbf{REST APIs}, OpenAPI, Swagger, JUnit, Mockito, Flyway, JasperReports, OAuth 2.0, SQL/PL, \textbf{MongoDB} (academic knowledge), PostgreSQL, Oracle Database
+
+\textbf{Support, DevOps \& Tools:} \textbf{L2 Production Support}, \textbf{Incident Investigation}, \textbf{Kibana (ELK Stack)}, BMC Remedy, \textbf{Jira}, \textbf{Google Kubernetes Engine (GKE)}, Docker, Kubernetes, Jenkins CI/CD, \textbf{Linux/Unix}, SSH, SuperPuTTY, SecureCRT, Git, Agile/Scrum
+
+\textbf{Frontend \& Others:} Angular, Angular Material, PrimeNG, Technical Documentation
+
+\textbf{Languages:} Arabic (Native or Bilingual) \textbar\ \textbf{English C1 (Full Professional Proficiency)} \textbar\ French B2 (Professional Working Proficiency) \textbar\ Spanish B2 (Professional Working Proficiency)
+\end{document}

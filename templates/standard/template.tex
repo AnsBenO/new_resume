@@ -1,0 +1,31 @@
+% !TEX program = lualatex
+
+\documentclass[10pt,a4paper]{article}
+
+% ---------- ATS-FRIENDLY SETUP ----------
+\usepackage[a4paper, margin=0.7cm]{geometry}
+
+\usepackage{fontspec}
+\IfFontExistsTF{Calibri}{\setmainfont[Ligatures=TeX]{Calibri}}{\setmainfont[Ligatures=TeX]{Carlito}}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+    citecolor=black
+}
+
+\pagestyle{empty}
+\raggedbottom
+
+\titleformat{\section}
+  {\large\bfseries\MakeUppercase}
+  {}{0em}{}
+\titlespacing{\section}{0pt}{0.6em}{0.2em}
+
+\newcommand{\jobheader}[3]{%
+  \noindent [#2] \textbf{#1}, \textit{#3}\par\vspace{4pt}
+}

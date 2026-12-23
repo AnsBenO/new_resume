@@ -1,0 +1,126 @@
+% !TEX program = lualatex
+
+\documentclass[10pt,a4paper]{article} % Reduced font size from 11pt to 10pt
+
+% ---------- ATS-FRIENDLY SETUP ----------
+% Ultra-compact 1cm margins to maximize printable area
+\usepackage[a4paper, margin=0.7cm]{geometry}
+
+\usepackage{fontspec}
+\IfFontExistsTF{Calibri}{\setmainfont[Ligatures=TeX]{Calibri}}{\setmainfont[Ligatures=TeX]{Carlito}}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+    citecolor=black
+}
+
+\pagestyle{empty}
+\raggedbottom % Prevents vertical stretching across the page
+
+% Tight section formatting (Reduced spacing above to 0.6em and below to 0.2em)
+\titleformat{\section}
+  {\large\bfseries\MakeUppercase}
+  {}{0em}{}
+\titlespacing{\section}{0pt}{0.6em}{0.2em}
+
+% Compact job header macro
+\newcommand{\jobheader}[3]{%
+  \noindent [#2] \textbf{#1}, \textit{#3}\par\vspace{4pt}
+}
+
+% Tight bullet point spacing (Removed linespread multiplier, zeroed itemsep/topsep)
+\setlist[itemize]{
+  leftmargin=1.5em,
+  itemsep=1.5pt,
+  topsep=2pt,
+  parsep=2pt,
+  partopsep=0pt
+}
+\begin{document}
+
+% ---------- HEADER ----------
+\begin{center}
+    {\LARGE \textbf{Anass Ben Omar}}\\[0.2em]
+    {\large Développeur Logiciel Full Stack }\\[0.4em]
+    Tétouan (mobile géographiquement), Maroc\\
+    \href{mailto:anas-ben-omar@outlook.com}{anas-ben-omar@outlook.com} \textbar\
+    \href{https://www.linkedin.com/in/anass-benomar-159374274}{linkedin.com/in/anass-benomar-159374274} \textbar\
+    \href{https://ansbeno.com}{ansbeno.com}
+\end{center}
+% ---------- PROFILE ----------
+\section*{Profil}
+Développeur Logiciel Full Stack possédant une expérience professionnelle dans le développement d’applications web ainsi qu’en support de production et gestion des applications.
+
+% ---------- WORK EXPERIENCE ----------
+\section*{Expérience Professionnelle}
+
+\jobheader{Ingénieur Full Stack (Projet de Fin d'Etude)}{Juillet 2026 -- Présent}{E-AMBITION, Maroc}
+\begin{itemize}
+    \item Développement de fonctionnalités « full-stack » à l’aide de \textbf{Java}, \textbf{Spring Boot} et \textbf{Angular Material} pour une application web, dans le cadre d’un stage de fin d’études.
+    \item Mise en œuvre de fonctionnalités clés de gestion des utilisateurs, des projets et des équipes pour les rôles d’administrateur et d’organisation, facilitant ainsi l’administration des utilisateurs et les flux de travail organisationnels.
+    \item Intégration des composants front-end et back-end via des \textbf{API REST}, en utilisant \textbf{OpenAPI}, \textbf{Swagger} et \textbf{Postman} pour la documentation, l’intégration et le test des points de terminaison (endpoints) de l’API.
+\end{itemize}
+
+\jobheader{Développeur Junior}{Octobre 2024 -- Juin 2026}{NTT DATA Maroc, Tétouan}
+\begin{itemize}
+    \item \textbf{Transport Hub -- Application de Gestion de Véhicules} (plateforme d'entreprise de gestion de flotte et de transport) : Développement de fonctionnalités avec \textbf{Spring Boot}, \textbf{Angular} et \textbf{PrimeNG}, permettant l'envoi automatisé de rapports par e-mail, le suivi des actions de réservation des utilisateurs et la gestion en temps réel de la disponibilité des véhicules ; résolution de problèmes frontend et backend sur l'ensemble de la pile applicative pour améliorer la fiabilité et l'expérience utilisateur.
+    \item \textbf{Kafaa'at -- Application de Gestion des Employés} (plateforme interne de gestion des employés et des projets) : Développement des modules de gestion des employés, de suivi des projets et de vivier de talents avec \textbf{Spring Boot}, \textbf{Angular} et \textbf{PrimeNG} ; création d'interfaces utilisateur réactives et amélioration des processus métier grâce au développement full-stack ; augmentation de la couverture de tests backend à plus de 80\% en utilisant \textbf{JUnit}, \textbf{Mockito} et \textbf{Jacoco}, en s'appuyant sur le développement assisté par IA pour améliorer l'efficacité de la création de tests et maintenir la qualité du code.
+
+
+\item \jobheader{Support de Production | Gestion des Applications}{Février 2025 -- Mars 2026}{TIM}
+\begin{itemize} [leftmargin=1.5em, itemsep=0.3em, parsep=0pt]
+    % \item Développement d'une application de bureau \textbf{Java} automatisant les flux de travail récurrents, permettant d'économiser jusqu'à 10 heures par semaine et d'éliminer les erreurs de saisie manuelle de données.
+    
+    \item Diagnostic des cas d'échec (KO) et des erreurs système en utilisant \textbf{Kibana} dans le cadre de la suite \textbf{Elasticsearch}, \textbf{Logstash} et \textbf{Kibana} (\textbf{ELK}) pour l'analyse des logs afin de minimiser le temps d'arrêt pour les utilisateurs finaux.
+    
+    \item Maintien de la santé des serveurs \textbf{Linux}/\textbf{Unix} via Secure Shell (\textbf{SSH}), \textbf{SuperPuTTY} et \textbf{SecureCRT}, en exécutant la maintenance du système de fichiers et le renouvellement des certificats Secure Sockets Layer (\textbf{SSL}).
+    
+    \item Administration d'applications conteneurisées sur \textbf{Google Kubernetes Engine} (\textbf{GKE}), surveillance et gestion des pods pour garantir la disponibilité continue du service.
+    
+    \item Exécution de pipelines d'Intégration Continue et de Déploiement Continu (CI/CD) via \textbf{Jenkins} pour les microservices back-end et \textbf{Adobe Experience Manager} (\textbf{AEM}) \textbf{CRX Package Manager} pour les mises à jour front-end.
+\end{itemize}
+\end{itemize}
+% \pagebreak
+
+
+% ---------- EDUCATION ----------
+\section*{Formation Académique}
+
+\jobheader{Diplôme du Cycle d'Approfondissement (DCA) -- Génie Logiciel et Développement Web}{Octobre 2025 -- Présent}{ENSA Tétouan, Génie Informatique}
+
+\jobheader{Technicien Spécialisé en Développement Digital -- Développement Web Full Stack}{2022 -- 2024}{ISMO -- OFPPT (Institut Spécialisé des Métiers de l'Offshoring (ISMO)), Tétouan}
+
+% ---------- CERTIFICATIONS ----------
+\section*{Certifications}
+\begin{itemize}
+    \item \textbf{OAuth 2.0} dans les applications \textbf{Spring Boot} -- Udemy -- \href{https://www.udemy.com/certificate/UC-b0d8b144-6a97-411b-8e3d-01cdb8f3efad/}{Lien}
+    \item Micro-Certification -- Welcome to \textbf{ServiceNow} -- ServiceNow -- \href{https://www.credly.com/badges/c749f509-40f0-4909-a883-db694c019229/public_url}{Lien}
+\end{itemize}
+
+% ---------- TRAINING ----------
+\section*{Formations Interne}
+\begin{itemize}
+    \item Programme de Formation Interne Java (Becario) -- \textbf{NTT DATA} -- Core Java, Jakarta EE, Spring Boot
+    \item Proyecto Cole -- \textbf{NTT DATA} - \textbf{Cervantes} -- Formation en Langue Espagnole  
+    \item Formation en IA Générative -- \textbf{NTT DATA} – \textbf{Knowledge Bridge Center} -- Ingénierie des Prompts et Intégration d'API d'IA
+    \item Angular Niveau II : Moyen -- \textbf{NTT DATA} - \textbf{Knowledge Bridge Center} -- Formation Typescript et Angular
+\end{itemize}
+
+
+% ---------- SKILLS ----------
+\section*{Compétences}
+\textbf{Techniques :} Java, Spring Boot, Angular, Angular Material, PrimeNG, JPA, Flyway, JUnit, Mockito, JasperReports, OAuth 2.0, SQL/PL, PostgreSQL, WebLogic, Google Kubernetes Engine (GKE), Jenkins CI/CD, Adobe Experience Manager (AEM) / CRX Package Manager, BMC Remedy, Kibana (ELK Stack), SSH, SuperPuTTY, SecureCRT, Gestion de Serveurs, Git, Agile/Scrum
+
+\textbf{Compétences Clés :} Communication Technique Claire, Collaboration Transversale, Documentation Technique, Résolution de Problèmes
+
+\textbf{Langues :} Arabe (Maternelle ou Bilingue)
+\textbar\ Anglais C1 (Professionnel Courant)  \textbar\ Français B2 (Capacité Professionnelle) 
+\textbar\ Espagnol B2 (Capacité Professionnelle)
+
+
+\end{document}

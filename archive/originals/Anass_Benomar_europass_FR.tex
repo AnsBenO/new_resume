@@ -1,0 +1,150 @@
+% !TEX program = lualatex
+% Europass-structured CV (sections, date format, language grid), kept text-based for ATS parsing.
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[a4paper, margin=1.4cm]{geometry}
+\usepackage{fontspec}
+\IfFontExistsTF{Calibri}{\setmainfont[Ligatures=TeX]{Calibri}}{\setmainfont[Ligatures=TeX]{Carlito}}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{hyperref}
+
+\hypersetup{colorlinks=true, linkcolor=black, urlcolor=black, citecolor=black}
+
+\pagestyle{empty}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Section headings (Europass style: uppercase, ruled)
+\titleformat{\section}
+  {\large\bfseries\MakeUppercase}
+  {}{0em}{}[\vspace{-0.4em}\rule{\linewidth}{0.5pt}]
+\titlespacing{\section}{0pt}{0.9em}{0.4em}
+
+% Europass entry: dates first, then title; organisation and place below
+\newcommand{\entry}[4]{%
+  \vspace{4pt}\noindent#1\quad\textbf{\MakeUppercase{#2}}\par\nopagebreak
+  \noindent\textit{#3}\ifx\relax#4\relax\else, #4\fi\par\nopagebreak\vspace{2pt}
+}
+
+\newcommand{\skillline}[2]{%
+  \noindent\hangindent=1em\hangafter=1 \textbf{#1 :} #2\par\vspace{3pt}
+}
+
+\setlist[itemize]{leftmargin=4em, labelsep=0.5em, itemsep=1.5pt, topsep=2pt, parsep=2pt, partopsep=0pt}
+
+\begin{document}
+\fontsize{11}{12.6}\selectfont
+
+% ---------- PERSONAL INFORMATION ----------
+\begin{center}
+    {\LARGE \textbf{Anass Ben Omar}}\\[0.5em]
+    Tétouan (mobile pour un déménagement), Maroc\\
+    % À ajouter avant l'envoi (informations personnelles Europass) :
+    % Téléphone : (+212) XXX XXX XXX \textbar\ Nationalité : XXXXX \textbar\ Date de naissance : JJ/MM/AAAA\\
+    E-mail : \href{mailto:anas-ben-omar@outlook.com}{anas-ben-omar@outlook.com} \textbar\
+    LinkedIn : \href{https://www.linkedin.com/in/anass-benomar-159374274}{linkedin.com/in/anass-benomar-159374274} \textbar\
+    Site web : \href{https://ansbeno.com}{ansbeno.com}
+\end{center}
+
+% ---------- ABOUT ME ----------
+\section*{À propos de moi}
+Développeur Full Stack et Ingénieur Support avec une expertise professionnelle dans la conception de services backend robustes avec Java et Spring Boot, combinée à une expérience pratique en support de production N2, analyse de logs et gestion d'applications d'entreprise.
+
+% ---------- EDUCATION AND TRAINING ----------
+\section*{Éducation et formation}
+
+\entry{10/2025 -- Actuel}{Diplôme du Cycle d'Approfondissement -- Génie Logiciel et Développement Web}{ENSA Tétouan}{Maroc}
+Domaine d'études : Génie Informatique (Génie Logiciel et Développement Web)\par
+
+\entry{2022 -- 2024}{Technicien Spécialisé en Développement Digital}{OFPPT (Office de la Formation Professionnelle et de la Promotion du Travail)}{Tétouan, Maroc}
+Domaine d'études : Développement Web Full Stack\par
+
+
+% ---------- WORK EXPERIENCE ----------
+\section*{Expérience professionnelle}
+
+\entry{07/2026 -- 10/2026}{Ingénieur Full Stack (Projet de Fin d'Études)}{E-AMBITION}{Maroc}
+\begin{itemize}
+    \item Développement de fonctionnalités full-stack en utilisant \textbf{Java} et \textbf{Spring Boot}, ainsi qu'Angular Material, pour une application web dans le cadre d'un stage de fin d'études.
+    \item Mise en œuvre de fonctionnalités de gestion des utilisateurs, des projets et des équipes pour les rôles d'administrateur et d'organisation.
+    \item Intégration des composants frontend et backend via des \textbf{API REST}, en utilisant OpenAPI, Swagger et Postman pour la documentation et le test des API.
+\end{itemize}
+
+\entry{10/2024 -- 06/2026}{Développeur Junior}{NTT DATA Maroc}{Tétouan, Maroc}
+\begin{itemize}
+    \item \textbf{Transport Hub -- Application de gestion de véhicules} : Développement de fonctionnalités avec \textbf{Spring Boot}, Angular et PrimeNG, incluant des \textbf{rapports automatiques par e-mail}, le suivi des réservations et la disponibilité des véhicules en temps réel ; résolution de problèmes frontend et backend afin \textbf{d'améliorer la fiabilité de l'application}.
+    \item \textbf{Kafaa'at -- Application de gestion des employés} : Développement de modules de gestion des employés, de suivi des projets et du vivier de talents avec \textbf{Spring Boot} et Angular ; \textbf{obtention d'une couverture de tests backend supérieure à 80\%} grâce à JUnit, Mockito et JaCoCo.
+\end{itemize}
+
+\entry{02/2025 -- 03/2026}{Support de Production N2 -- Gestion d'Applications}{TIM}{}
+\begin{itemize}
+    \item Analyse des pannes de production et des erreurs applicatives à l'aide de \textbf{Kibana et de la suite ELK} (Elasticsearch, Logstash, Kibana), analyse des logs pour appuyer le diagnostic et la résolution des incidents.
+    \item Résolution de problèmes de serveurs \textbf{Linux/Unix} via SSH, SuperPuTTY et SecureCRT, réalisation de la maintenance du système de fichiers et renouvellement des certificats SSL.
+    \item Surveillance d'\textbf{applications conteneurisées sur Google Kubernetes Engine (GKE)}, investigation au niveau des pods et soutien à la disponibilité du service.
+    \item Collaboration en \textbf{anglais} avec les développeurs, les équipes de support et les ingénieurs d'infrastructure via \textbf{messagerie instantanée, appels téléphoniques et réunions Microsoft Teams} afin d'analyser les incidents, d'échanger des constatations techniques et de coordonner le dépannage.
+\end{itemize}
+
+
+\pagebreak
+% ---------- LANGUAGE SKILLS ----------
+\section*{Compétences linguistiques}
+
+\textbf{Langue(s) maternelle(s) :} Arabe
+
+\vspace{4pt}
+\textbf{Autre(s) langue(s) :}
+
+\vspace{3pt}
+\small
+\begin{tabular}{@{}l c c c c c@{}}
+ & \textbf{Écouter} & \textbf{Lire} & \textbf{S'exprimer en continu} & \textbf{Prendre part à une conversation} & \textbf{Écrire} \\
+\textbf{Anglais} & C2 & C2 & C1 & C1 & C1 \\
+\textbf{Français} & B2 & B2 & B2 & B1 & B1 \\
+\textbf{Espagnol} & B2 & B2 & B2 & B1 & B1 \\
+\end{tabular}
+\normalsize
+
+\vspace{2pt}
+{\small Niveaux : A1/A2 : utilisateur élémentaire ; B1/B2 : utilisateur indépendant ; C1/C2 : utilisateur expérimenté (Cadre européen commun de référence pour les langues).}
+
+% ---------- ADDITIONAL INFORMATION ----------
+\section*{Certifications et Formations}
+
+\textbf{Certificats}
+\begin{itemize}
+    \item \textbf{C1 Advanced English Core Skills} (Score : 585/600) -- British Council
+    \item \textbf{OAuth 2.0} dans les applications \textbf{Spring Boot} -- Udemy -- \href{https://www.udemy.com/certificate/UC-b0d8b144-6a97-411b-8e3d-01cdb8f3efad/}{Lien}
+    \item Micro-Certification : Welcome to \textbf{ServiceNow} -- ServiceNow -- \href{https://www.credly.com/badges/c749f509-40f0-4909-a883-db694c019229/public_url}{Lien}
+\end{itemize}
+
+\textbf{Formations}
+\begin{itemize}
+          \item Programme interne de formation \textbf{Java} (Becario) -- NTT DATA -- Core Java, Jakarta EE, \textbf{Spring Boot}
+          \item Formation \textbf{IA Générative} -- NTT DATA Knowledge Bridge Center -- Prompt Engineering et intégration d'API d'IA
+    \item \textbf{Angular} Niveau II : Intermédiaire -- NTT DATA Knowledge Bridge Center -- Formation TypeScript et Angular
+
+\end{itemize}
+% ---------- DIGITAL SKILLS ----------
+\section*{Compétences numériques}
+
+\skillline{Développement backend}{\textbf{Java}, \textbf{Spring Boot}, JPA, Hibernate, \textbf{API REST}, OpenAPI, Swagger, JUnit, Mockito, Flyway, JasperReports, OAuth 2.0, SQL/PL, \textbf{MongoDB} (connaissances académiques), PostgreSQL, Oracle Database}
+
+\skillline{Support, DevOps et outils}{\textbf{Support de Production N2}, \textbf{Analyse et investigation d'incidents}, \textbf{Kibana (Suite ELK)}, BMC Remedy, \textbf{Jira}, \textbf{Google Kubernetes Engine (GKE)}, Docker, Kubernetes, Jenkins CI/CD, \textbf{Linux/Unix}, SSH, SuperPuTTY, SecureCRT, Git}
+
+\skillline{Frontend et documentation}{Angular, Angular Material, PrimeNG, Documentation technique}
+
+% ---------- COMMUNICATION / ORGANISATIONAL ----------
+\section*{Compétences communicationnelles et organisationnelles}
+
+\skillline{Communication}{Collaboration quotidienne en anglais avec les développeurs, les équipes de support et les ingénieurs d'infrastructure par messagerie instantanée, appels téléphoniques et réunions Microsoft Teams lors de l'investigation des incidents.}
+
+\skillline{Organisation}{Environnement de travail Agile/Scrum ; gestion des incidents et traitement des tickets sur BMC Remedy et Jira.}
+
+
+\end{document}
